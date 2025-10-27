@@ -1,0 +1,5 @@
+{
+  "internal_integration_secret": "ntn_YOUR_NOTION_INTEGRATION_SECRET_HERE",
+  "database_id": "YOUR_DATABASE_ID_HERE",
+  "template_page_id": "YOUR_TEMPLATE_PAGE_ID_HERE"
+}
